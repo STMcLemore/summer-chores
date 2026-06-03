@@ -14,5 +14,5 @@ The program simulates a person completing a series of summer chores in order. Af
 ## Run
 
 ```bash
-node index.js
+node callbackVersion.js
 ```
