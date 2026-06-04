@@ -13,14 +13,17 @@ The program simulates a person completing a series of summer chores in order. Af
 - Error handling with `.catch()`
 - `setTimeout()`
 - `Math.random()`
+- Async Await
 
 ## Files
 
 - `callbackVersion.js` — Completes chores using nested callback functions, demonstrating callback hell.
 - `promiseVersion.js` — Completes the same chores using Promises and promise chaining for cleaner asynchronous code.
+- `asyncAwaitVersion.js` — Uses async/await syntax to perform the chores sequentially with a more readable, synchronous-style flow.
 
 ## Run
 
 ```bash
 node callbackVersion.js
 node promiseVersion.js
+node asyncAwaitVersion.js
